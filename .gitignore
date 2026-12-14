@@ -3,8 +3,9 @@ node_modules/
 .pnp
 .pnp.js
 
-# Production & Build Bundles
-dist/
+# Production & Build Bundles (dist/ is included in repo)
+!dist/
+!dist/**
 dist-ssr/
 build/
 *.tsbuildinfo
@@ -50,30 +51,13 @@ android/app/*.iml
 # Environment Files & Secrets
 .env
 .env.local
+.env.development
 .env.development.local
+.env.test
 .env.test.local
+.env.production
 .env.production.local
 .env*.local
-!.env.example
-*.log
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-# System & OS Files
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-
-
-# Additional environment secrets
-.env.production
-.env.development
-.env.test
 !.env.example
 
 # Signing and credentials
@@ -84,28 +68,18 @@ Thumbs.db
 secrets/
 credentials/
 
-# Archives and generated files
-*.zip
-*.tar
-*.gz
-*.bak
-*.tmp
-coverage/
-.cache/
-
-# Extra security
-.env.production
-.env.development
-.env.test
-!.env.example
-*.p12
-*.pfx
-*.key
-*.mobileprovision
-secrets/
-credentials/
-
-# Generated files and archives
+# Logs and system files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
 *.zip
 *.tar
 *.gz
